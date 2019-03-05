@@ -27,6 +27,7 @@ Ejecutar de la siguiente manera:
 5. Finalmente para entrar a nuestra aplicacion debemos entrar desde un navegador, ya que es una aplicacion web, la dirección es la siguiente: http://localhost:5000
 
 ![Aplicacion Web](https://raw.githubusercontent.com/JorgeNiebla/RestApp/master/Documentacion/Ejecutar%20Aplicacion/Cliente%20Web.PNG)
+
 ![Aplicacion Web 2](https://raw.githubusercontent.com/JorgeNiebla/RestApp/master/Documentacion/Ejecutar%20Aplicacion/Cliente%20Web%202.PNG)
 
 Nota Importante: los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
